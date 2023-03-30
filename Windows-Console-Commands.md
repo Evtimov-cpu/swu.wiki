@@ -8,7 +8,7 @@ _4. systeminfo - информация за системата_
 
 _5. sc query state=all - налични сервизи_
 
-_6. tasklist /svc - процеси и сервизи _
+_6. tasklist/svc - процеси и сервизи_
 
 _7. ipconfig - мрежова конфигурация_
 

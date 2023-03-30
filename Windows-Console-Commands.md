@@ -1,25 +1,24 @@
-1. ver - версия на Windows
+_ 1. ver - версия на Windows_
+ _2. whoami /all - информация за потребителя_
+ _3. hostname - име на системата_
 
-2. whoami /all - информация за потребителя
+_4. systeminfo - информация за системата_
 
-3. hostname - име на системата
+_5. sc query state=all - налични сервизи_
 
-4. systeminfo - информация за системата
+_6. tasklist /svc - процеси и сервизи _
 
-5. sc query state=all - налични сервизи
+_7. ipconfig - мрежова конфигурация_
 
-6. tasklist /svc - процеси и сервизи 
+_8. net user - локални потребители_
 
-7. ipconfig - мрежова конфигурация
+_9. net localgroup - локални групи_
 
-8. net user - локални потребители
+_10. netsh advfirewall show allprofiles - настройки на firewall_
 
-9. net localgroup - локални групи
+_11. net accounts - политики за акаунти_
 
-10. netsh advfirewall show allprofiles - настройки на firewall
+_12.  wmic useraccount get name,sid_
+ _13. netstat -a - отворени портове на машината_
 
-11. net accounts - политики за акаунти
 
-12.  wmic useraccount get name,sid
-
-13. netstat -a - отворени портове на машината

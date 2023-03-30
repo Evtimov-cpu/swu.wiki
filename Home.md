@@ -1,1 +1,1 @@
-Welcome to the swu wiki!
+Welcome to the Evtimov wiki!

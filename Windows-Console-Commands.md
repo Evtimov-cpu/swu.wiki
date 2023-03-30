@@ -21,6 +21,7 @@ _10. netsh advfirewall show allprofiles - настройки на firewall_
 _11. net accounts - политики за акаунти_
 
 _12.  wmic useraccount get name,sid_
- _13. netstat -a - отворени портове на машината_
+ 
+_13. netstat -a - отворени портове на машината_
 
 

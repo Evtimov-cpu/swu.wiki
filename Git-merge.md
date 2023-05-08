@@ -8,3 +8,7 @@ To combine various branches into one, the Git merge command is used. Take into a
 **And then update the local dev branch using the command:**
 
 __$ git fetch__
+
+*Then, finally, merge it using the command:* 
+
+_$ git merge <branch-name>_

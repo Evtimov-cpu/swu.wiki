@@ -4,3 +4,7 @@
 To combine various branches into one, the Git merge command is used. Take into account that you must first be on the specific branch you want to merge with your feature branch. To merge your feature branch into the development branch, you need to switch to the dev branch using the command:* 
 
 **$ git checkout dev** 
+
+**And then update the local dev branch using the command:**
+
+__$ git fetch__

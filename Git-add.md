@@ -6,3 +6,7 @@ __Using the Git add command, files can be transferred from the Working Directory
 
 _$ git add <file1> <file2> … <fileN>_
 
+*To add all the files:*
+
+__$ git add -A__
+

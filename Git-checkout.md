@@ -5,4 +5,6 @@ The following command can also be used to check out files.*
 
 $ git checkout <branch-name>
 
-*If you want to create and switch to a new branch, use the command:*  
+*If you want to create and switch to a new branch, use the command:* 
+
+**$ git checkout -b <new-branch-name>** 

@@ -5,3 +5,5 @@
 **$ git push** 
 
 __To create a new brand and upload it, use the command:__
+
+_$ git push --set-upstream_

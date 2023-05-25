@@ -1,6 +1,6 @@
 # Append
 
-__Using the Git add command, files can be transferred from the Working Directory to the Staging Index. To compare your local version to the version in the remote repository, you can use the Git add command to save your modifications in a file to the staging area. Use the Git add command to include your new or modified file in the staging area before committing it.__
+__The append command can be used by programs to open files in another directory as if they were located in the current directory. The append command is available in MS-DOS as well as in all [32-bit]versions of Windows. The append command is not available in 64-bit versions of Windows..__
 
 **To add particular files, use the command:**
 

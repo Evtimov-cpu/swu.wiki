@@ -1,7 +1,7 @@
 # whoami
 ![version](https://github.com/Evtimov-cpu/swu/assets/119589756/4b3961de-e038-47f5-9839-fd9a235005b1)
 
-**In the realm of Git, branches are fundamental. Multiple developers can collaborate on the same project simultaneously by using branches. The git branch command can create, list, and even delete branches.**
+**Показва информация за потребителя, групата и привилегиите на потребителя, който в момента е влязъл в локалната система. Ако се използва без параметри, whoami показва текущия домейн и потребителското име.**
 
 __$ git branch <branch-name>__
 

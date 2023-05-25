@@ -3,7 +3,9 @@
 
 **Показва информация за потребителя, групата и привилегиите на потребителя, който в момента е влязъл в локалната система. Ако се използва без параметри, whoami показва текущия домейн и потребителското име.**
 
-__$ git branch <branch-name>__
+__whoami [/upn | /fqdn | /logonid]
+whoami {[/user] [/groups] [/priv]} [/fo <Format>] [/nh]
+whoami /all [/fo <Format>] [/nh]__
 
 *You can create a branch locally using this command. If you want to push the new branch into the remote repository – use the following command.*
 

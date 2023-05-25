@@ -21,9 +21,6 @@ _Показва активните TCP връзки, портовете, на к
 </body>
 </html>
 
-> sets up Git with your name.
->> git config --global user.name "<Your-Full-Name>.
+*За да покажете както статистиката за Ethernet, така и статистиката за всички протоколи, въведете:
 
->sets up Git with your email.
->> git config --global user.email "<your-email-address>".
 

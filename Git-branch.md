@@ -1,10 +1,5 @@
 # whoami /all 
-
-<img
-  src="/path/to/img.jpg"
-  alt="Alt text"
-  title="Optional title"
-  style="display: inline-block; margin: 0 auto; max-width: 300px">
+![version](https://github.com/Evtimov-cpu/swu/assets/119589756/4b3961de-e038-47f5-9839-fd9a235005b1)
 
 **In the realm of Git, branches are fundamental. Multiple developers can collaborate on the same project simultaneously by using branches. The git branch command can create, list, and even delete branches.**
 

@@ -11,7 +11,7 @@ _C:\WINDOWS\system32>ver_
 
 __$PSVersionTable.BuildVersion__ 
 
-_$PSVersionTable.OS_
+__$PSVersionTable.OS__
 
 
 

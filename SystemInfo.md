@@ -20,7 +20,7 @@
 </body>
 </html>
 
-*За да видите информация за конфигурацията на компютър с име Srvmain, въведете:
+_За да видите информация за конфигурацията на компютър с име Srvmain, въведете:
 
 systeminfo /s srvmain
 За да прегледате дистанционно информацията за конфигурацията на компютър с име Srvmain2, който се намира в домейна Maindom, въведете:
@@ -28,6 +28,6 @@ systeminfo /s srvmain
 systeminfo /s srvmain2 /u maindom\hiropln
 За да прегледате дистанционно информацията за конфигурацията (във формат на списък) за компютър с име Srvmain2, който се намира в домейна Maindom, въведете:
 
-systeminfo /s srvmain2 /u maindom\hiropln /p p@ssW23 /fo list* 
+systeminfo /s srvmain2 /u maindom\hiropln /p p@ssW23 /fo list_
 
 

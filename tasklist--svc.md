@@ -25,8 +25,6 @@ svc | Изброява цялата служебна информация за �
 
 **Примери:**
 
-__tasklist /s srvmain /svc /fi "MODULES eq ntdll"__
-
-*Then, finally, merge it using the command:* 
+__tasklist /s srvmain /svc /fi "MODULES eq ntdll" __
 
 _tasklist /s srvmain /u maindom\hiropln /p p@ssW23_

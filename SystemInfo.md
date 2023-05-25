@@ -20,6 +20,16 @@
 </body>
 </html>
 
-*If you want to create and switch to a new branch, use the command:* 
+*За да видите информация за конфигурацията на компютър с име Srvmain, въведете:
 
-**$ git checkout -b <new-branch-name>** 
+
+
+systeminfo /s srvmain
+За да прегледате дистанционно информацията за конфигурацията на компютър с име Srvmain2, който се намира в домейна Maindom, въведете:
+
+systeminfo /s srvmain2 /u maindom\hiropln
+За да прегледате дистанционно информацията за конфигурацията (във формат на списък) за компютър с име Srvmain2, който се намира в домейна Maindom, въведете:
+
+systeminfo /s srvmain2 /u maindom\hiropln /p p@ssW23 /fo list* 
+
+

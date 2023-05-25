@@ -1,5 +1,8 @@
 # net user
 
+![Netuser](https://github.com/Evtimov-cpu/swu/assets/119589756/8fafb86a-e1f1-46ba-be56-a69ca247aba5)
+
+
 *Net user е инструмент от команден ред, който е вграден в Windows 10. За да стартирате net user, отворете командния ред, въведете net user с подходящите параметри и след това натиснете ENTER.*
 
 <html>

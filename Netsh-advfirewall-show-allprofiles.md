@@ -1,5 +1,7 @@
 # netsh advfirewall show allprofiles
 
+![firewall_profiles](https://github.com/Evtimov-cpu/swu/assets/119589756/d9b706f6-aa3c-4e1c-bc11-c7285bb8acbb)
+
 * Контекстът на командния ред netsh advfirewall firewall е наличен в Windows Server 2012 R2. Този контекст предоставя функционалността за управление на поведението на защитната стена на Windows, която се предоставяше от контекста netsh firewall firewall.
 * Този контекст осигурява и функционалност за по-прецизен контрол на правилата на защитната стена. Тези правила включват следните настройки за всеки профил:
 Домейн

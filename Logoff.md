@@ -1,4 +1,4 @@
-# Append
+# Logoff
 
 __The append command can be used by programs to open files in another directory as if they were located in the current directory. The append command is available in MS-DOS as well as in all [32-bit]versions of Windows. The append command is not available in 64-bit versions of Windows..__
 

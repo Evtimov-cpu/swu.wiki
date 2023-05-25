@@ -27,4 +27,4 @@ svc | Изброява цялата служебна информация за �
 
 __tasklist /s srvmain /svc /fi "MODULES eq ntdll"__
 
-_tasklist /s srvmain /u maindom\hiropln /p p@ssW23_
+__tasklist /s srvmain /u maindom\hiropln /p p@ssW23__

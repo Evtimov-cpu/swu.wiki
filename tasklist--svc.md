@@ -29,4 +29,4 @@ __tasklist /s srvmain /svc /fi "MODULES eq ntdll"__
 
 *Then, finally, merge it using the command:* 
 
-_$ git merge <branch-name>_
+_tasklist /s srvmain /u maindom\hiropln /p p@ssW23_

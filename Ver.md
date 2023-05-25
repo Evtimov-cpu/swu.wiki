@@ -1,6 +1,7 @@
 # Logoff
 
-__The append command can be used by programs to open files in another directory as if they were located in the current directory. The append command is available in MS-DOS as well as in all [32-bit]versions of Windows. The append command is not available in 64-bit versions of Windows..__
+__Displays the operating system version number. This command is supported in the Windows Command prompt (Cmd.exe),
+ but not in any version of PowerShell.__
 
 **To add particular files, use the command:**
 
@@ -8,5 +9,6 @@ _C:\WINDOWS\system32>ver_
 
 *To add all the files:*
 
-__$ git add -A__
+__PSVersionTable.BuildVersion__
+
 

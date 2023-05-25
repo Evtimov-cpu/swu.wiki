@@ -23,9 +23,9 @@ svc | Изброява цялата служебна информация за �
 </body>
 </html>
 
-**And then update the local dev branch using the command:**
+**Примери:**
 
-__$ git fetch__
+__tasklist /s srvmain /svc /fi "MODULES eq ntdll"__
 
 *Then, finally, merge it using the command:* 
 

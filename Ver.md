@@ -9,6 +9,8 @@ _C:\WINDOWS\system32>ver_
 
 *To add all the files:*
 
-__PSVersionTable.BuildVersion__
+__$PSVersionTable.BuildVersion__
+__$PSVersionTable.OS__
+
 
 

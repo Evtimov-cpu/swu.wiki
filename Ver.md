@@ -4,8 +4,7 @@ __The append command can be used by programs to open files in another directory 
 
 **To add particular files, use the command:**
 
-_$ append [[<drive>:]<path>[;...]] [/x[:on|:off]] [/path:[:on|:off] [/e]
-append;_
+_C:\WINDOWS\system32>ver_
 
 *To add all the files:*
 

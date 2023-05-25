@@ -18,10 +18,6 @@ net help <команда> | Показва помощ за посочената 
 </body>
 </html>
 
-__To create a new brand and upload it, use the command:__
+Когато използвате net user без параметри, се извежда списък на потребителските акаунти на компютъра. Можете също така да въведете net users.
 
-_$ git push --set-upstream_
-
-*On the other hand, you can obtain updates from a remote repository using the Git pull command. When you use this command, both Git fetch and Git merge operations are carried out, updating local changes and uploading updates to remote repositories.*
-
-_$ git pull_
+Паролата трябва да отговаря на минималната дължина на паролата, която е зададена с командата net accounts /minpwlen. Една парола може да съдържа до 127 символа.

@@ -4,7 +4,7 @@ Bio: IT Student
 
 Location: Dupnica, Bulgaria
 
-Email: ivoevtimov44@gmail.co
+Email: ivoevtimov44@gmail.com
 
 Twitter: twitter.com/Evtimov_01
 

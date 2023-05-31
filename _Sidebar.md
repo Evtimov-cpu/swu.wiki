@@ -1,59 +1,10 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Github Side Menu</title>
-    <style>
-        /* Define the styles for the side menu */
-        .sidebar {
-            position: fixed;
-            left: 0;
-            top: 0;
-            height: 100%;
-            width: 200px;
-            background-color: #333;
-            color: #fff;
-            padding: 20px;
-        }
+<div style="position: fixed; left: 0; top: 0; height: 100%; width: 200px; background-color: #333; color: #fff; padding: 20px;">
+    <a href="#home" style="display: block; margin-bottom: 10px; color: #fff; text-decoration: none; font-weight: bold;">Home</a>
+    <a href="#about" style="display: block; margin-bottom: 10px; color: #fff; text-decoration: none; font-weight: bold;">About</a>
+    <a href="#projects" style="display: block; margin-bottom: 10px; color: #fff; text-decoration: none; font-weight: bold;">Projects</a>
+    <a href="#contact" style="display: block; margin-bottom: 10px; color: #fff; text-decoration: none; font-weight: bold;">Contact</a>
+</div>
 
-        /* Style the menu items */
-        .sidebar a {
-            display: block;
-            margin-bottom: 10px;
-            color: #fff;
-            text-decoration: none;
-            font-weight: bold;
-            transition: all 0.3s ease;
-        }
+# Welcome to My GitHub Repository
 
-        /* Add a hover effect */
-        .sidebar a:hover {
-            background-color: #555;
-        }
-
-        /* Style the active menu item */
-        .sidebar a.active {
-            background-color: #555;
-        }
-
-        /* Add some space for the content */
-        .content {
-            margin-left: 200px;
-            padding: 20px;
-        }
-    </style>
-</head>
-<body>
-    <div class="sidebar">
-        <a href="#home" class="active">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </div>
-
-    <!-- Add your main content here -->
-    <div class="content">
-        <h1>Welcome to My GitHub Repository</h1>
-        <p>This is the main content of your repository.</p>
-    </div>
-</body>
-</html>
+This is the main content of your repository.

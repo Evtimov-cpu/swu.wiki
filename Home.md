@@ -6,7 +6,7 @@ Location: Dupnica, Bulgaria
 
 Email: ivoevtimov44@gmail.com
 
-Twitter: twitter.com/Evtimov_01
+Twitter:  twitter.com/Evtimov_01
 
 About Me:
 Hi there! I'm Ivo Evtimov, a IT Student in Blagoevgrad, Bulgaria.I love to explore new technologies.

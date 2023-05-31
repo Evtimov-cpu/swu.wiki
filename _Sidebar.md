@@ -1,10 +1,24 @@
-<div style="position: fixed; left: 0; top: 0; height: 100%; width: 200px; background-color: #333; color: #fff; padding: 20px;">
-    <a href="#home" style="display: block; margin-bottom: 10px; color: #fff; text-decoration: none; font-weight: bold;">Home</a>
-    <a href="#about" style="display: block; margin-bottom: 10px; color: #fff; text-decoration: none; font-weight: bold;">About</a>
-    <a href="#projects" style="display: block; margin-bottom: 10px; color: #fff; text-decoration: none; font-weight: bold;">Projects</a>
-    <a href="#contact" style="display: block; margin-bottom: 10px; color: #fff; text-decoration: none; font-weight: bold;">Contact</a>
-</div>
+<details>
+<summary>Menu</summary>
 
-# Welcome to My GitHub Repository
+- [Home](#home)
+- [About](#about)
+- [Projects](#projects)
+- [Contact](#contact)
 
-This is the main content of your repository.
+</details>
+
+# Home
+Welcome to My GitHub Repository! This is the main content of your repository.
+
+# About
+This section provides information about your project, its purpose, and any relevant details.
+
+# Projects
+In the Projects section, you can showcase your different projects and provide details about each one.
+
+# Contact
+Feel free to reach out to me if you have any questions or suggestions. Here are my contact details:
+- Email: [example@example.com](mailto:example@example.com)
+- Twitter: [@example](https://twitter.com/example)
+

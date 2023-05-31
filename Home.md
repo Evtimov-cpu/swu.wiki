@@ -14,7 +14,7 @@ I believe in the power of collaboration and enjoy working with diverse teams to 
 
 Skills:
 - Programming Languages: JavaScript Basics
-- Front-end: HTML, CSS
+- Front-end: HTML, CSS Basics
 
 Feel free to browse my repositories
 If you have any questions or would like to collaborate on a project, feel free to reach out to me via email or social media. Happy coding!
